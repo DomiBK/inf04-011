@@ -29,7 +29,7 @@ class Program
  
             Console.WriteLine("Jeszcze raz? (t/n)");
             string odp = Console.ReadLine();
-            if (odp.ToLower() != "t")
+            if (odp.ToLower() != "t" && odp.ToUpper() != "T")
                 gra = false;
         }
     }
